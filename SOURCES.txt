@@ -1,0 +1,243 @@
+SOURCE CODE FOR FFMPEG 9.0.2 (FULL BUILD) AS SHIPPED WITH VYNORIQ ENHANCE 1.0.0
+
+Binary: ffmpeg.exe and ffprobe.exe from the 9.0.2 'full' Windows build by Gyan Doshi,
+https://www.gyan.dev/ffmpeg/builds/ , made on 19 September 2026. Vynoriq did not change them.
+Licence: GNU GPL version 3 (LICENSE-GPLv3.txt). Each library keeps its own licence, found inside its archive.
+Build configuration and library versions: README-build.txt.
+
+How the versions were chosen:
+- Libraries with a version in README-build.txt: that exact version or commit.
+- libcaca, libcdio-paranoia: the release that matches the short version in the list.
+- cairo and libva: development versions without a release file, so the official repository as it was on the build day.
+- mingw-w64-*: source packages of the MSYS2 toolchain that the build used, newest up to the build day
+  (zlib, nettle, gnutls, expat, bzip2: the version found inside ffmpeg.exe).
+- Build recipes for the mingw-w64 packages are the PKGBUILD files inside them.
+
+Something missing? Write to support@vynoriq.com.
+
+FILES (SHA-256, size, name, taken from)
+
+d3c12eb324edf05e214608b6a395a51dd95770ed9d45520185d6c3a206811c99       83716  AMF-headers-1.5.2.tar.gz
+    https://github.com/GPUOpen-LibrariesAndSDKs/AMF/releases/download/v1.5.2/AMF-headers-v1.5.2.tar.gz
+28f928e4fc84079f5a49e6ab9ea27251dbf9be59e55f334a6904df62e1a7ab81     6698506  aom-023743a7d7.tar.gz
+    https://aomedia.googlesource.com/aom/+archive/023743a7d7.tar.gz
+5fa2e8cc4923a2e31410a69bd4bb4c82eb1ee2c90ba93d17c66536f19f020599       47402  aribb24-5e9be27.tar.gz
+    https://codeload.github.com/nkoriyama/aribb24/tar.gz/5e9be27
+892e03bd10fe22ce8c5195f5ee6de77dc148f4f760b776b2c4ad6dc56979f5ff    10818489  AviSynthPlus-5c82777b.tar.gz
+    https://codeload.github.com/AviSynth/AviSynthPlus/tar.gz/5c82777b
+ac46e9e850f849b0f233c72156a2f7c946452bc9a7460e72f11086636103fb49    48056036  cairo-1.18.5-git.tar.gz
+    https://gitlab.freedesktop.org/cairo/cairo.git commit 7e71c0d18a13698673f732a97eee4eaef058fae6
+7065ec9db48ac1fa929ec6c42afcd966605b1bfe48b6d5e64c25378a05f4fb02     1581744  chromaprint-1.6.1.tar.gz
+    https://codeload.github.com/acoustid/chromaprint/tar.gz/v1.6.1
+3fcd27c0f2a2ec920cf76003a5e36464267798fb14d81db087176589d48a7c39     8106575  codec2-310777b1.tar.gz
+    https://codeload.github.com/drowe67/codec2/tar.gz/310777b1
+063cd017a27624ac9b505e394ac13a3ba4d5be37cbe1991a9a2de49542b03c91     1749316  dav1d-a34e0685.tar.gz
+    https://code.videolan.org/videolan/dav1d/-/archive/a34e0685/dav1d-a34e0685.tar.gz
+1ee4d601e4a8b394de71f48cef97d7fc5dc500cd87390773800476b7ad5e575f      534481  davs2-b41cf11.tar.gz
+    https://codeload.github.com/pkuvcl/davs2/tar.gz/b41cf11
+0aa2b1de2a5698b20a23e93d539a9a8e82ca0117496c5bdf05d198805f42bb3b    17333895  ffmpeg-946fcce07b.tar.gz
+    https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/946fcce07b6dcd0331c8cc609192aeff5e1924f8
+8179b4b496eb326fafefc2e6ac6e1002615611854011a078cede6c304a729a89    20236636  flite-6c9f20d.tar.gz
+    https://codeload.github.com/festvox/flite/tar.gz/6c9f20d
+dc49de6b01a266eef4876a4dd34d9842c475d3e28ff2eff63bd2fb760ab56261     2515533  freetype-2.14.3.tar.gz
+    https://codeload.github.com/freetype/freetype/tar.gz/VER-2-14-3
+2d6ee162a4b5127d5cfc80ac83bb568c4f1f30efcee75ed22680335bd06a6c25     4275317  frei0r-5585a36.tar.gz
+    https://codeload.github.com/dyne/frei0r/tar.gz/5585a36
+1558b708dee122ae3c88926d4d2ba4eb91fa3612af62cd6fe0ab07d623d09d8b     2143702  fribidi-c928e4c.tar.gz
+    https://codeload.github.com/fribidi/fribidi/tar.gz/c928e4c
+9c09b901149c729df745057dafa815278aaa101b84d2b6e14f16a42de52f97f2     4632787  glslang-16.6.0.tar.gz
+    https://codeload.github.com/KhronosGroup/glslang/tar.gz/16.6.0
+a3c40c6471928383f4abfcb2e8f24012a1f562be2f17b8d672145d5986681a92       66597  gsm-1.0.24.tar.gz
+    https://www.quut.com/gsm/gsm-1.0.24.tar.gz
+e20f69214884680a07e7ff91cb938ea161be9b93c381cea5cdbc2cbd8f08135f    38770151  harfbuzz-64e2b532.tar.gz
+    https://codeload.github.com/harfbuzz/harfbuzz/tar.gz/64e2b532
+27d24f279e4b81bd17ecbdcc38e4c42991bb388826c0b200067ce0eb59d3da5b       71053  ladspa-sdk-1.17.tar.gz
+    https://www.ladspa.org/download/ladspa_sdk_1.17.tgz
+ddfe36cab873794038ae2c1210557ad34857a4b6bdc515785d1da9e175b1da1e     1524133  lame-3.100.tar.gz
+    https://downloads.sourceforge.net/project/lame/lame/3.100/lame-3.100.tar.gz
+cb4bf968aa66e3d5d16d1f094a99595966d4330cbd6be46c66129f2747ad2b0d     7595799  lcms2-2.16.tar.gz
+    https://codeload.github.com/mm2/Little-CMS/tar.gz/lcms2.16
+21268fc1128f4b91b01a841ac35847c1c3b84927def1b584aadaf99c86a9abe1     2931604  lensfun-12f5976c.tar.gz
+    https://codeload.github.com/lensfun/lensfun/tar.gz/12f5976c
+649b50bde99272b97c66af2a8400163e2f84eae072d252daa26baaaf0866a1c2      240834  libaribcaption-1.1.2.tar.gz
+    https://codeload.github.com/xqq/libaribcaption/tar.gz/v1.1.2
+6192ca22c747f23412cdebb6ed3abcc208e964fb87c0e25057b72af3deef14d5      352283  libass-b2fe9d8.tar.gz
+    https://codeload.github.com/libass/libass/tar.gz/b2fe9d8
+4af7e93825fd7f59a30faebcda80fe40f73905fffc337391c0b1de946b283ea6      669765  libbluray-1.5.1.tar.gz
+    https://code.videolan.org/videolan/libbluray.git commit a24f4fad4d62893de647abc8671397747b2359dd
+6aaafd81aae3898ee40148dd1349aab348db9bfae9767d0e66e0b07ddd4b2528      733415  libbs2b-3.1.0.tar.gz
+    https://downloads.sourceforge.net/project/bs2b/libbs2b/3.1.0/libbs2b-3.1.0.tar.gz
+3edb8763a8f888ed4d4b85b3a056e81c840d5d27f79bdebc0b991688b23084f2      729604  libcaca-0.99.beta20.tar.gz
+    https://codeload.github.com/cacalabs/libcaca/tar.gz/v0.99.beta20
+186892539dedd661276014d71318c8c8f97ecb1250a86625256abd4defbf0d0c     2450370  libcdio-paranoia-10.2.tar.bz2
+    https://ftp.gnu.org/gnu/libcdio/libcdio-paranoia-10.2+2.0.2.tar.bz2
+bf461337c6a8fcea7493e06360f94d46e10e257a5f08f4cc2f428ca3a4f74002      104489  libdvdnav-8147ccd.tar.gz
+    https://code.videolan.org/videolan/libdvdnav/-/archive/8147ccd/libdvdnav-8147ccd.tar.gz
+51cc7f1fb9eaf6ecc5c7765aeac5fcf9fefae593cb6f6656a000a0669ece6a25      127037  libdvdread-0f30df5.tar.gz
+    https://code.videolan.org/videolan/libdvdread/-/archive/0f30df5/libdvdread-0f30df5.tar.gz
+26cc300d0259b694fa228502a51e5cda9c9897d6a82389fb93ce7a261511708d      359911  libgme-0.6.6.tar.gz
+    https://codeload.github.com/libgme/game-music-emu/tar.gz/0.6.6
+05440e45447c5aba33020138d939549c8f939d6bbb2f6101b8e763029d78edbd     2007735  libilbc-6adb26d4a4.tar.gz
+    https://github.com/TimothyGu/libilbc commit 6adb26d4a4e159cd66d4b4c5e411cd3de0ab6b5e
+85cff87d8bc17b1388741634b8815832eab9e171555690dbd0d7f559a345ded8   131869175  libjxl-0754c260.tar.gz
+    https://github.com/libjxl/libjxl commit 0754c260190adf38a972b8da2958ded17790e3c5
+276752ff54ce6a77d54ec133397b9d7e71f90caf3d9afa32d8b0e891b8ecb8af     1659909  liblc3-1.1.3.tar.gz
+    https://codeload.github.com/google/liblc3/tar.gz/v1.1.3
+457ca5a6c179656d66c01505c0d95fafaead4329b9dbaa0f997d00a3508ad9de      576566  libmodplug-0.8.9.0.tar.gz
+    https://downloads.sourceforge.net/project/modplug-xmms/libmodplug/0.8.9.0/libmodplug-0.8.9.0.tar.gz
+1f7d1174bbd5d1112d60894fabcc5dae9e4cc2ed5ae5a1a77f0147d5faaf64ae     7349391  libplacebo-3330a51.tar.gz
+    https://github.com/haasn/libplacebo commit 3330a515d62139259c26239014f286e233bd3a5c
+9e40eeb87f014790531ad41326cc271b930a65962e4b15231b301fc59b29fe31     3507334  librist-0.2.20.tar.gz
+    https://code.videolan.org/rist/librist/-/archive/v0.2.20/librist-v0.2.20.tar.gz
+49560f677d96e3706a904ac2de1116e25f3680937d51e5c92198fcba4a1c1e9f      759680  libssh-0.12.2.tar.xz
+    https://www.libssh.org/files/0.12/libssh-0.12.2.tar.xz
+e0c35771b425c32a052ffb358a2aed14219340ab850b48dc85b01939c0513a31     1220808  libtheora-1.2.0.tar.gz
+    https://codeload.github.com/xiph/theora/tar.gz/v1.2.0
+b4b52e22e0899127e663c440f18ae7ce111d45bbe30943b264beb9856d706568      308935  libva-2.25.0pre.tar.gz
+    https://github.com/intel/libva commit 6b07f7100512817f736967e899b8c26313c20623
+4de3e2faf1e8307fb282e4a43f443191810f6a6b0a484fffa7995ba1c814c6ec    12974961  libvpl-2.17.tar.gz
+    https://codeload.github.com/intel/libvpl/tar.gz/v2.17.0
+80436e84c1ab80984916e6ec86aa8b812a03b251067c733fc2494ff3979c048e     5675767  libvpx-d2413e2ca.tar.gz
+    https://codeload.github.com/webmproject/libvpx/tar.gz/d2413e2ca
+ab9b403b5929097b2f2f3d53da9b0138ae69eb4d86ccf8b4a01dc24cd31f246e     3865173  libwebp-1f34635.tar.gz
+    https://codeload.github.com/webmproject/libwebp/tar.gz/1f34635
+2f0f93875aac21990d20f1eaf0ad8b970eb6f186c663c77ae47aaaf9e5711fcf      644113  mingw-w64-brotli-1.2.0-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-brotli-1.2.0-1.src.tar.zst
+fd9360917314d1cbccb3cb15ed8450d1e56b8a9f733b606504aba52c52159e54      818825  mingw-w64-bzip2-1.0.8-4.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-bzip2-1.0.8-4.src.tar.zst
+966058864d10c69f87e700e68586a31cacbfe5c2b50e84d62bcea3b05bd1fc16      522308  mingw-w64-expat-2.8.4-2.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-expat-2.8.4-2.src.tar.zst
+3d3f5489e62f1045aff687389500ffb65744c7e76970af879eccde1f887b3b58     4229778  mingw-w64-fftw-3.3.11-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-fftw-3.3.11-1.src.tar.zst
+7df65dbf84397f4f71c6aa0bd39fac93f839d6b87f04a935773b69828740230d      659688  mingw-w64-fontconfig-2.18.3-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-fontconfig-2.18.3-1.src.tar.zst
+f288f944fd9609db220bcf6a8dd0703a5674eeb906ef35eb8485bb8192135994     2097066  mingw-w64-gmp-6.3.0-2.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-gmp-6.3.0-2.src.tar.zst
+7889cd73810d909642c0f122b40cfe0eaec5b0d2985804f145cd90c6a51c0435     7280076  mingw-w64-gnutls-3.8.13-3.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-gnutls-3.8.13-3.src.tar.zst
+eb76ce274c68ea6bad0883144c21e44a803ec94fed9dc0f6584feb0a8415a1d6    13317053  mingw-w64-graphite2-1.3.15-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-graphite2-1.3.15-1.src.tar.zst
+ce2cbf7c1c2af92796a35250a3e3e5669968446656dc78b278d89ac650ed14bb     3691338  mingw-w64-highway-1.4.0-3.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-highway-1.4.0-3.src.tar.zst
+9e56942d5abe0064284d462d38cacd2c5d9293d5de43a136231a69d0b4e75fb6     1722634  mingw-w64-libcdio-2.4.0-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-libcdio-2.4.0-1.src.tar.zst
+641ea78ce0333839eab5262656f03fdcfd8496d7388bd7b27e4f0638aeed9adf     1582238  mingw-w64-libffi-3.8.0-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-libffi-3.8.0-1.src.tar.zst
+74428280c17094da5b702c29b2e1a0abae59556ea5dfdd65705cc8ccc1e000fb     5131029  mingw-w64-libiconv-1.19-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-libiconv-1.19-1.src.tar.zst
+cd83e8514fbeb6a4499299b88691b9b9ecc3114cca1e2be4f6c54aab6ae9ddd0     2147337  mingw-w64-libidn2-2.3.8-4.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-libidn2-2.3.8-4.src.tar.zst
+d8cd07a39d2d85823fbc2d659f9144a4d7137dbeb5d35db75f4d12f334686468   195174782  mingw-w64-libmysofa-1.3.5-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-libmysofa-1.3.5-1.src.tar.zst
+af94ea3c4011694b7a68904144ec1ab73c6c649152c78cb93a7df2a6c386b351      606383  mingw-w64-libogg-1.3.6-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-libogg-1.3.6-1.src.tar.zst
+9e985fc4cef509ec689f982dc6a948e9a8ee5184db25d65e9dd4c21872092348     1081411  mingw-w64-libpng-1.6.58-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-libpng-1.6.58-1.src.tar.zst
+7528af70b04da314fd5adc8c4ffe63d4bdc2f616ac7d3ac0d28876a1ac4eae52     3321928  mingw-w64-libsamplerate-0.2.2-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-libsamplerate-0.2.2-1.src.tar.zst
+10ba67720ef639b3eeb7e8b45c0144a4e63a3ed0a2e8db3c48d75b6b84725839      733327  mingw-w64-libsndfile-1.2.2-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-libsndfile-1.2.2-1.src.tar.zst
+c626129c5131eef0a45c736274f0844747605a105161cc0f7d39f6e1c70ed0ff     1732161  mingw-w64-libtasn1-4.21.0-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-libtasn1-4.21.0-1.src.tar.zst
+a5bafb360d5c13c5c52ef071d5a8288ce2345346b902f20ed6e9322766ec60eb     4770800  mingw-w64-libunistring-1.4.2-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-libunistring-1.4.2-1.src.tar.zst
+e283bdd176377f82c3af57458d8623afedbba6d504d4480f93f49e39fb0a1417     3805864  mingw-w64-libxml2-2.15.4-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-libxml2-2.15.4-1.src.tar.zst
+453187e86139bce3c5b94542cc709ead7f523f0fc33ce4cc2b8fe9d5a9719cdd     2630115  mingw-w64-nettle-4.0-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-nettle-4.0-1.src.tar.zst
+428ff54ce217a2f7c62f0ca5c0aaecf4b8e9350092612741e9f1f182037267ce       89920  mingw-w64-opencl-headers-2~2026.05.29-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-opencl-headers-2~2026.05.29-1.src.tar.zst
+0be227bcce59cf8b49cffa1e0f759b704d6de080977457e2643338c4a570ba86      116266  mingw-w64-opencl-icd-2026.05.29-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-opencl-icd-2026.05.29-1.src.tar.zst
+b60a8978d0e45f433ee8db7825d9ba90cc38956c89ab52055c05546f421942f9    54893770  mingw-w64-openssl-3.6.4-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-openssl-3.6.4-1.src.tar.zst
+1665c40c6237bbb9be868ecfc00ab65f9038047e4c608126de575ae4ecb5ca12     1094024  mingw-w64-p11-kit-0.26.5-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-p11-kit-0.26.5-1.src.tar.zst
+2661cb135a6448f6d594e4642a643b2dec6fa0d773ac046aa786987a719160ed      662111  mingw-w64-pixman-0.46.4-3.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-pixman-0.46.4-3.src.tar.zst
+847da728a130dd9b59c1d8228877f564ae7160483070894bf0536442b59a14c8      232417  mingw-w64-shaderc-2026.3-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-shaderc-2026.3-1.src.tar.zst
+4082735b9f40527966fcadd19dfdcafd8313d5187abae5d53c270af448aa7c4f     1992199  mingw-w64-spirv-cross-1~1.4.357.0-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-spirv-cross-1~1.4.357.0-1.src.tar.zst
+f872e2f63b443c3366e92394c564559b4e2e9813848af288f91ece9dabd105f5     3510081  mingw-w64-spirv-tools-3~1.4.357.0-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-spirv-tools-3~1.4.357.0-1.src.tar.zst
+b8acbc56b2bfe08df7bffff423f3bf07ee85dbec4e07416017ab04c8afb9d13e     1569458  mingw-w64-xz-5.8.4-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-xz-5.8.4-1.src.tar.zst
+9f274086ee2aa74e449908443f5e225855a4fe20f2abddadb4d18c0194c1ceff     1311495  mingw-w64-zlib-1.3.1-1.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-zlib-1.3.1-1.src.tar.zst
+306797282df799e95d550e6d0bb4b0a7b848027b8e13893a24236e060837c217     2402010  mingw-w64-zstd-1.5.7-2.src.tar.zst
+    https://repo.msys2.org/mingw/sources/mingw-w64-zstd-1.5.7-2.src.tar.zst
+069b81f333268de28c91d85276d0b9ded7bcaa9ba1fd3a03574ec98c875c2597       86239  nv-codec-headers-eddcea9.tar.gz
+    https://codeload.github.com/FFmpeg/nv-codec-headers/tar.gz/eddcea9
+ecc41c1bb7a9b5a1da7d834b3af39bedbdd018747d2f2804245bbf04bbe7cd29     1608736  openal-soft-7532541.tar.gz
+    https://codeload.github.com/kcat/openal-soft/tar.gz/7532541
+1bbc0b4b5b170f6226af620cb701dcaa767a53a95a570973b6d11c32c82c05e1   136869248  openapv-a5312e4.tar.gz
+    https://codeload.github.com/AcademySoftwareFoundation/openapv/tar.gz/a5312e4
+483eb4061088e2b34b358e47540b5d495a96cd468e361050fae615b1809dc4a1      939179  opencore-amr-0.1.6.tar.gz
+    https://downloads.sourceforge.net/project/opencore-amr/opencore-amr/opencore-amr-0.1.6.tar.gz
+a695fbe19c0165f295a8531b1e4e855cd94d0875d2f88ec4b61080677e27188a     2157028  openjpeg-2.5.4.tar.gz
+    https://codeload.github.com/uclouvain/openjpeg/tar.gz/v2.5.4
+cdeb24cfb90b3841b49c8bf017012b905a82a48b06fac58e1544fbf8e64fb357    17408670  openmpt-6c0a06bc.tar.gz
+    https://codeload.github.com/OpenMPT/openmpt/tar.gz/6c0a06bc
+05929de55643094d4a024459f22629d4af45aa74ba5371919dd75de63661bb7a     4956173  opus-503d81b1.tar.gz
+    https://codeload.github.com/xiph/opus/tar.gz/503d81b1
+5385bc1b8c2f20f3b91d258bf8ccc8cf62023935df2d2676b5b67049f31a049c      190419  qrencode-4.1.1.tar.gz
+    https://codeload.github.com/fukuchi/libqrencode/tar.gz/v4.1.1
+73c12ea33d337ec38fb81218c7674f57dba7ec0570bddd5c7f7a977c0deb64c5       42916  quirc-1.2.tar.gz
+    https://codeload.github.com/dlbeer/quirc/tar.gz/v1.2
+2c3a1f19e117c14c034690263b6105346df6e640a85d379830c3316701476411     3041195  rav1e-31435de.tar.gz
+    https://codeload.github.com/xiph/rav1e/tar.gz/31435de
+24300f48a8014b7c863b573a9647e61b1b19b37875e2cdd92005e64c6424d266      290305  rubberband-4.0.0.tar.gz
+    https://codeload.github.com/breakfastquay/rubberband/tar.gz/v4.0.0
+8cc45c62189eec3a3edd74150f25e0d3629b6f0d2f59275a082ef72f8ec42dfe     7903996  SDL2-b90ac9502.tar.gz
+    https://codeload.github.com/libsdl-org/SDL/tar.gz/b90ac9502
+565b87867d6f8e6616a236445d194e36f4daa9b4e7af823fcf5010af7610c49e      940443  shine-3.1.1.tar.gz
+    https://codeload.github.com/toots/shine/tar.gz/3.1.1
+90f74bc1fbf78a6c56b3c4a082a05103b3a56bb17bca1a27e052ea11723292dc     1108618  snappy-1.2.2.tar.gz
+    https://codeload.github.com/google/snappy/tar.gz/1.2.2
+b111c15fdc8c029989330ff559184198c161100a59312f5dc19ddeb9b5a15889       94384  soxr-0.1.3.tar.xz
+    https://downloads.sourceforge.net/project/soxr/soxr-0.1.3-Source.tar.xz
+1f811553a368b00a65da4b5555daaecdae3ece4b9ec5ee120733509ad29a09a4     1050563  speex-0589522.tar.gz
+    https://codeload.github.com/xiph/speex/tar.gz/0589522
+ff2588e17a407db7ca5ebd691eac41d4219708905605422ccb735e9221b561e8     1801645  srt-cae8f62.tar.gz
+    https://codeload.github.com/Haivision/srt/tar.gz/cae8f62
+f1de33b540388e7dbdeb401bcd9af684680d1930071cd1ef73ba10117b39586f    11116197  SVT-AV1-0c1c4deca.tar.gz
+    https://gitlab.com/AOMediaCodec/SVT-AV1/-/archive/0c1c4deca/SVT-AV1-0c1c4deca.tar.gz
+e5d2e8eaf038b54fffcadea3525e78eb7e21aceacbefd306cb52cc2ed66083a3     1601806  SVT-JPEG-XS-43cc4b4.tar.gz
+    https://codeload.github.com/OpenVisualCloud/SVT-JPEG-XS/tar.gz/43cc4b4
+9f3f03bc9e1038d900f86002c7dce4b49109b3a61544800fc62d71dc51829f05      432780  twolame-0.4.0.tar.gz
+    https://codeload.github.com/njh/twolame/tar.gz/0.4.0
+faa1f1f82badc0603d9944bb5af7b961dd42236e2c3a7aa8fcfc080bbeb5b157      629262  uavs3d-1.2.tar.gz
+    https://codeload.github.com/uavs3/uavs3d/tar.gz/v1.2
+2da8a4b945746647a6d9df0c2745475cf527832e75bbbb4a1ade25e7b8c23619      316688  vid.stab-e2445c4.tar.gz
+    https://codeload.github.com/georgmartius/vid.stab/tar.gz/e2445c4
+58378e2ae166a8f192bd9ac033be1eb6f18c016afd67e6268d4d85580f42cd4c    18589050  vmaf-f85a8536.tar.gz
+    https://codeload.github.com/Netflix/vmaf/tar.gz/f85a8536
+5652b391e0f0e296417b841b02987d3fd33e6c0af342c69542cbb016a71d9d4e      608936  vo-amrwbenc-0.1.3.tar.gz
+    https://downloads.sourceforge.net/project/opencore-amr/vo-amrwbenc/vo-amrwbenc-0.1.3.tar.gz
+95d38f6743258dcf9f223c6838cb831a89ca14dcf5724dc5e4fb525371fdd7c0     1244585  vorbis-1b75110b.tar.gz
+    https://codeload.github.com/xiph/vorbis/tar.gz/1b75110b
+c9d5c827df006a9d560e3cce3b78619bfd9cf46fbb8a71f6f15f50e6da6fccd2     1865873  vulkan-loader-bde79ad2.tar.gz
+    https://codeload.github.com/KhronosGroup/Vulkan-Loader/tar.gz/bde79ad2
+5c6685688077724eb61cab1bed80fefb947fb4e1f20f262d1b4a84b5db2efbdb     2391428  vvenc-8370641.tar.gz
+    https://codeload.github.com/fraunhoferhhi/vvenc/tar.gz/8370641
+57e280cee375ab02425b806ad5146b99f6eb9357e3c2b31357c8a6af2e2e44ae     9353438  whisper.cpp-1.9.4.tar.gz
+    https://codeload.github.com/ggml-org/whisper.cpp/tar.gz/v1.9.4
+8f3073feb4b98eba64f0439621cde77192d44799fd04018edb1cce80d7322bb9     1039037  x264-0480cb0.tar.gz
+    https://code.videolan.org/videolan/x264/-/archive/0480cb0/x264-0480cb0.tar.gz
+2d53caffd91f6a1409f56ca2268e86484c405feb482cedf02f56dd57d2929bef     2077215  x265-116b875.tar.gz
+    https://codeload.github.com/Multicorewareinc/x265/tar.gz/116b87573ed0cec20b75ccacd5641bf06f6e57bd
+1e6d731cd64cb2a8940a0a3fd24f9c2ac3bb39357d802432a47bc20bad52c6ce      834707  xavs2-1.4.tar.gz
+    https://codeload.github.com/pkuvcl/xavs2/tar.gz/1.4
+febfdb532819bbf36b1b04e74d3ef328ad0f0f2db6224ddb7640fce6bd0014f4      360865  xevd-0.7.0.tar.gz
+    https://codeload.github.com/mpeg5/xevd/tar.gz/v0.7.0
+f60950d063f52adf11ed7196c0bbb0503fa107b0e43af06bdc81fecc24f2a62e      876859  xeve-0.7.0.tar.gz
+    https://codeload.github.com/mpeg5/xeve/tar.gz/v0.7.0
+abbdcbd39555691dd1c9b4d08f0a031376a3b211652c0d8b3b8aa9be1303ce2d      820854  xvid-1.3.7.tar.gz
+    https://downloads.xvid.com/downloads/xvidcore-1.3.7.tar.gz
+6c972d1e6a91a0ecd79c3236f04cf0126f2f4dfbbad407d72b4606a7ba93f9c6      875547  zeromq-4.3.5.tar.gz
+    https://codeload.github.com/zeromq/libzmq/tar.gz/v4.3.5
+422751afbe6c9de79a19d6b0b2e5ac1b43f1d104b65b78f1b369889b78501122     2150665  zimg-67e0603.tar.gz
+    https://github.com/sekrit-twc/zimg commit 67e0603271c080e22c8429856dd4a8a56587e61e
+e6c954fde2a5a635187f19e1ab870a88c1a982012c5f1b33b8f2513e0ab7a50e      943158  zvbi-0.2.45.tar.gz
+    https://codeload.github.com/zapping-vbi/zvbi/tar.gz/v0.2.45
