@@ -2,6 +2,13 @@
 
 > 🌐 **More free tools and Windows software at [vynoriq.com](https://vynoriq.com)**: [Free tools](https://vynoriq.com/tools/) · [Toolbox](https://vynoriq.com/tools/all/) · [Software](https://vynoriq.com/software/)
 
+## In short
+
+- **What it does:** The exact FFmpeg source code used to build the FFmpeg that ships with Vynoriq Enhance.
+- **Why use it:** It keeps Vynoriq Enhance fully within the GPL v3 licence, so anyone can see and rebuild the same FFmpeg.
+- **Price:** Free. More free tools and software at [vynoriq.com](https://vynoriq.com).
+
+
 Vynoriq Enhance is a free Windows app that makes video larger and sharper. It uses FFmpeg to read and write video files.
 
 The FFmpeg we ship is the unchanged 9.0.2 "full" build by [Gyan Doshi](https://www.gyan.dev/ffmpeg/builds/), under the GNU GPL version 3. This repository holds the source code for that build, as the licence asks.
